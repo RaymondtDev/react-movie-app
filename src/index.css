@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@plugin "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+:root {
+  --header-bg: #1f1e1e;
+  --search-bg: #303030;
+  --primary-bg: #303030;
+  --card-bg: #1f1e1e;
+  --overlay: linear-gradient(bottom left to top right, rgba(0, 0, 0, 0.24),rgba(255, 255, 255, 0.24));
+  --grid: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+#root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-size: 16px;
+  background-color: var(--primary-bg);
+}
+
+img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+input {
+  border: 2px solid var(--search-bg);
+  font-size: 1.15rem;
+}
+
+input:focus {
+  outline: none;
+}
+
+h1 {
+  font-size: 2rem;
+}
